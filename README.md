@@ -14,7 +14,7 @@ Then open `http://localhost:8000` in a browser. VS Code's Live Server extension 
 
 ## Portfolio media
 
-Gameplay clips are stored in the `assets` folder. Keep video files reasonably compressed so visitors can load the page quickly. GitHub rejects individual files larger than 100 MB, so `assets/tahanan-gameplay.mp4` is excluded from the initial upload and its portfolio panel displays a temporary notice. Compress it below the GitHub limit or host it elsewhere before adding it back.
+Gameplay clips are stored in the `assets` folder. Keep video files reasonably compressed so visitors can load the page quickly. GitHub rejects individual files larger than 100 MB; keep each video below that limit.
 
 ## Publish with GitHub Pages
 
